@@ -14,6 +14,7 @@ My C programming practice and college assignments.
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0125-valid-palindrome](https://github.com/simranlikestocode/c-programming-assignments/tree/main/0125-valid-palindrome/) | Easy |
 | [0412-fizz-buzz](https://github.com/simranlikestocode/c-programming-assignments/tree/main/0412-fizz-buzz/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -63,5 +64,6 @@ My C programming practice and college assignments.
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0125-valid-palindrome](https://github.com/simranlikestocode/c-programming-assignments/tree/main/0125-valid-palindrome/) | Easy |
 | [0283-move-zeroes](https://github.com/simranlikestocode/c-programming-assignments/tree/main/0283-move-zeroes/) | Easy |
 <!---LeetCode Topics End-->
