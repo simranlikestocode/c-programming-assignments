@@ -18,6 +18,7 @@ My C programming practice and college assignments.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/simranlikestocode/c-programming-assignments/tree/main/0412-fizz-buzz/) | Easy |
+| [1929-concatenation-of-array](https://github.com/simranlikestocode/c-programming-assignments/tree/main/1929-concatenation-of-array/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -25,6 +26,7 @@ My C programming practice and college assignments.
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/simranlikestocode/c-programming-assignments/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/simranlikestocode/c-programming-assignments/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/simranlikestocode/c-programming-assignments/tree/main/1672-richest-customer-wealth/) | Easy |
+| [1929-concatenation-of-array](https://github.com/simranlikestocode/c-programming-assignments/tree/main/1929-concatenation-of-array/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
